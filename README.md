@@ -1,16 +1,42 @@
-# React + Vite
+# React Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Todo Application built with React and Vanilla CSS featuring a clean glassmorphism user interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Add new tasks
+* Delete tasks
+* Mark tasks as completed
+* Local Storage persistence
+* Responsive design
+* Glassmorphism UI
+* Built using React Hooks
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React
+* JavaScript (ES6+)
+* Vite
+* Vanilla CSS
+* Local Storage API
 
-## Expanding the ESLint configuration
+## Concepts Practiced
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* useState
+* useEffect
+* Conditional Rendering
+* Event Handling
+* Local Storage
+* Array Methods (map, filter)
+* Responsive Design
+
+## Installation
+
+```bash
+npm install
+npm run dev
+```
+
+## Author
+
+Omkesh Yannawar
